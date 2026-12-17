@@ -19,7 +19,7 @@
 ### ⭐ Featured projects
 
 #### [erdify](https://github.com/devsuit-berlin/erdify)
-> 🚀 Generate ERDs (PlantUML, Mermaid, JSON, HTML) from your SQLModel, SQLAlchemy, Django, Pydantic, dataclass models and SQL DDL — zero dependencies, pure AST, no database required!
+> 🚀 Generate ERDs (PlantUML, Mermaid, JSON, HTML) from your SQLModel, SQLAlchemy, Django, Pydantic, dataclass models, SQL DDL, Snowflake and dbt — zero dependencies, pure AST, no database required!
 
 [![erdify stars](https://img.shields.io/github/stars/devsuit-berlin/erdify?style=social)](https://github.com/devsuit-berlin/erdify)
 [![PyPI version](https://img.shields.io/pypi/v/erdify)](https://pypi.org/project/erdify/)
@@ -30,7 +30,7 @@ pip install erdify
 ```
 
 #### [erdify-studio](https://github.com/devsuit-berlin/erdify-studio)
-> 🎨 Arrange your erdify ERDs by drag and drop, commit the layout to git and keep it in sync in CI — no Node required!
+> 🎨 Arrange your erdify ERDs by drag and drop, commit the layout to git and check it in CI — no Node required!
 
 [![erdify-studio stars](https://img.shields.io/github/stars/devsuit-berlin/erdify-studio?style=social)](https://github.com/devsuit-berlin/erdify-studio)
 [![PyPI version](https://img.shields.io/pypi/v/erdify-studio)](https://pypi.org/project/erdify-studio/)
