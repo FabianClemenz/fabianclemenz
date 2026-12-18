@@ -42,11 +42,11 @@ pip install erdify-studio
 
 ### ✍️ Latest blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Server Hardening to CIS Level 1, Part 2: Kernel, Filesystems, Logging and Audit](https://fabianclemenz.github.io/posts/server-hardening-cis-level-1-system/)
+- [Server Hardening to CIS Level 1, Part 1: Accounts, SSH and Firewall](https://fabianclemenz.github.io/posts/server-hardening-cis-level-1-access/)
 - [ER Diagrams for Snowflake, Without a Connection](https://fabianclemenz.github.io/posts/erdify-snowflake/)
 - [Home Assistant and MCP: Never Without OAuth](https://fabianclemenz.github.io/posts/home-assistant-mcp-oauth/)
 - [Shipping a Vue App Inside a Python Package](https://fabianclemenz.github.io/posts/vue-app-in-a-python-package/)
-- [Publishing to PyPI Without an API Token](https://fabianclemenz.github.io/posts/pypi-trusted-publishing/)
-- [Designing a 3D Print by Talking to Blender](https://fabianclemenz.github.io/posts/blender-mcp-3d-printing/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>📖 More at <a href="https://fabianclemenz.github.io">fabianclemenz.github.io</a></sub>
